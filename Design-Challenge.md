@@ -1,6 +1,6 @@
 # Gemeenteniconen.nl
 
-Opdrachtgever: Open Gemeenten
+Opdrachtgever: OpenGemeenten
 
 ## Over OpenGemeenten
 
@@ -19,11 +19,23 @@ De kern van de opdracht valt uiteen in twee vragen:
 3. **Hoe kunnen de nog niet geïmplenteerde features bijdragen aan een betere gebruikservaring en conversie (zie feature wishlist)**
 
 ### Feature wishlist
+Functionaliteit | Gebruikerswaarde | Passend bij Static Web
+-- | -- | --
+Icon finder / zoekassistent | Bezoekers vinden ook zonder de juiste vakterm een passend icoon. | Zoeken, filters, states, client-side JavaScript, toegankelijkheid.
+Vergelijk en kies variant | Een gebruiker ziet snel welke van de vier icoonvarianten past bij een huisstijl of toepassing. | Interactie, tabs/radio buttons, visuele hiërarchie, toetsenbordbediening.
+Downloadconfigurator | Bezoeker kiest icoon, variant, formaat en eventueel kleur vóór downloaden. | Formulieren, feedback, validatie, progressive enhancement.
+Icoonpaspoort | Per icoon: betekenis, synoniemen, gebruiksadvies, varianten, downloads en licentie. | Semantische detailpagina, informatiearchitectuur, contentstructuur, SEO-basis.
+Favorieten / selectie | Gebruiker verzamelt iconen voor een project en downloadt of deelt die selectie. | localStorage, states, feedback, toegankelijke dynamische interface.
+Collecties voor taken | Bijvoorbeeld “verhuizen”, “paspoort aanvragen”, “zorg”, “afval” of “vergunningen”. | Navigatie, categorisatie, kaarten, zoek- en browsegedrag.
+Gebruikssituatie-zoeker | Niet zoeken op icoonnaam, maar op: “Ik wil iets over afval, parkeren of identiteit uitleggen.” | User stories, synoniemen, zoekinteractie en contentontwerp.
+Toegankelijkheidschecker voor icoongebruik | Helpt ontwerpers bepalen: decoratief of informatief? Is een tekstlabel nodig? | Form flow, toegankelijke feedback, inhoudelijke UX.
+Embed-/codegenerator | Gebruiker stelt een veilige SVG-, HTML- of React-snippet samen. | Formulieren, copy-to-clipboard, foutmeldingen. De technische output moet door OpenGemeenten worden gevalideerd.
+Voorbeeldgenerator | Toont hetzelfde icoon in een knop, label, kaart of formulier, met goed gebruik en anti-patterns. | Components, states, bestaande huisstijl, Storybook-achtige documentatie.
 
+</body></html>
 
 
 **Design challenge: onderzoek en verbeter de gebruikservaring van [gemeenteniconen.nl](http://gemeenteniconen.nl/) vanuit toegankelijkheid, responsive ontwerp, performance en client-side interactie. Voer afgebakende WCAG-audit uit en implementeer verbetering. Ontwerp, test en bouw  de UI voor de nieuwe features van de wensenlijst**
-
 
 
 ## Resources
