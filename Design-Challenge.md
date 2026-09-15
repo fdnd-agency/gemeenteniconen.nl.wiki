@@ -33,7 +33,7 @@ De kern van de opdracht valt uiteen in twee vragen:
 | Voorbeeldgenerator | Toont hetzelfde icoon in een knop, label, kaart of formulier, met goed gebruik en anti-patterns. | Components, states, bestaande huisstijl, Storybook-achtige documentatie. |
 
 
-**Design challenge: onderzoek en verbeter de gebruikservaring van [gemeenteniconen.nl](http://gemeenteniconen.nl/) vanuit toegankelijkheid, responsive ontwerp, performance en client-side interactie. Voer afgebakende WCAG-audit uit en implementeer verbetering. Ontwerp, test en bouw  de UI voor de nieuwe features van de wensenlijst**
+**Design challenge: onderzoek en verbeter de gebruikservaring van [gemeenteniconen.nl](http://gemeenteniconen.nl/) vanuit toegankelijkheid, responsive ontwerp, performance en client-side interactie. Voer afgebakende WCAG-audit uit en implementeer verbetering. Ontwerp, test en bouw  de UI voor de nieuwe features van de wensenlijst aan de hand van de eerder genoemde principes.**
 
 
 
