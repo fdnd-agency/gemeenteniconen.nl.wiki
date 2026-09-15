@@ -16,7 +16,7 @@ De kern van de opdracht valt uiteen in twee vragen:
 
 1. **Is het goed gebouwd?** Voldoet de website aan de belangrijkste principes van het web; toegankelijkheid, responsiveness en performance?
 2. **Wordt het goed gevonden en werkt het goed?** Hoe verbeteren we de vindbaarheid (wereldwijd), de snelheid, het zoeken binnen de site en het beheer van synoniemen?
-3. **Hoe kunnen de nog niet geïmplenteerde features bijdragen aan een betere gebruikservaring en conversie (zie feature wishlist)**
+3. **Nieuwe functionaliteiten toevoegen** Hoe kunnen de nog niet geïmplenteerde features bijdragen aan een betere gebruikservaring en conversie (zie feature wishlist)?
 
 ### Feature wishlist
 | Functionaliteit | Gebruikerswaarde | Passend bij Static Web |
