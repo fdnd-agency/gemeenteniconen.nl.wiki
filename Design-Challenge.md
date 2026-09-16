@@ -21,11 +21,10 @@ De kern van de opdracht valt uiteen in twee vragen:
 ### Feature wishlist
 | Functionaliteit | Gebruikerswaarde | Prioriteit |
 | --- | --- | --- |
-| Icon finder / zoekassistent | Bezoekers vinden ook zonder de juiste vakterm een passend icoon. | 
-must have |
+| Icon finder / zoekassistent | Bezoekers vinden ook zonder de juiste vakterm een passend icoon. | must have |
 | Vergelijk en kies variant | Een gebruiker ziet snel welke van de vier icoonvarianten past bij een huisstijl of toepassing. | must have |
 | Downloadconfigurator | Bezoeker kiest icoon, variant, formaat en eventueel kleur vóór downloaden. | must have |
-| Icoonpaspoort | Per icoon: betekenis, synoniemen, gebruiksadvies, varianten, downloads en licentie. | Semantische detailpagina, informatiearchitectuur, contentstructuur, SEO-basis. |
+| Icoonpaspoort | Detailpagina per icoon: betekenis, synoniemen, gebruiksadvies, varianten, downloads en licentie. | must have |
 | Favorieten / selectie | Gebruiker verzamelt iconen voor een project en downloadt of deelt die selectie. | should have|
 | Collecties voor taken | Bijvoorbeeld “verhuizen”, “paspoort aanvragen”, “zorg”, “afval” of “vergunningen”. | could have |
 | Gebruikssituatie-zoeker | Niet zoeken op icoonnaam, maar op: “Ik wil iets over afval, parkeren of identiteit uitleggen.” | could have |
