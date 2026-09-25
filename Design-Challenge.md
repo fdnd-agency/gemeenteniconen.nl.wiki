@@ -43,5 +43,17 @@ De kern van de opdracht valt uiteen in twee vragen:
  
 [Figma design](figma.com/design/KYkt8UKictzViPjx1C5frt/Gemeenteniconen?node-id=0-1&t=FWPhsTRTy9nG7kn7-1)  
 
+## Studentenwerk
 
+**Semester 1 - Static Web**
 
+| Naam | Sprint 2 | Sprint 3 | Sprint 4 | Sprint 5 | 
+| :----- | :----- | :----- | :----- | :----- |
+| Celeste | [Sprint 2](https://github.com/celeste0012/the-client-website) | ... | ... | ... |
+| Jarellsa  | [Sprint 2](https://github.com/JS5603/the-client-website) | ... | ... | ... |
+| Melissa | [Sprint 2](https://github.com/melis5016/the-client-website) | ... | ... | ... |
+| Queeny | [Sprint 2](https://github.com/Queeny2003/the-client-website) | ... | ... | ... |
+| Rosa | [Sprint 2](https://github.com/RosavandenBos/the-client-website) | ... | ... | ... |
+| Rowynn | [Sprint 2](https://github.com/rowynn-eu/fdnd-the-client-website) | ... | ... | ... |
+| Sami | [Sprint 2](https://github.com/samielb/the-client-website) | ... | ... | ... |
+| Sophie | [Sprint 2](https://github.com/SophieeDiepenmaat/the-client-website) | ... | ... | ... |
